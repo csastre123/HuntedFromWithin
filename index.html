@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Hunted From Within - Video Hover</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      width: 100%;
+      height: 100%;
+      background-color: black;
+    }
+
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <video id="miVideo" muted>
+    <source src="https://dl.dropboxusercontent.com/scl/fi/6e3zwygc2tnz4a3aieia5/HuntedFromWithin.mp4?rlkey=iviry3yqjdau8s6wnkqe6hfri&st=klj9p1dx" type="video/mp4">
+    Tu navegador no soporta el video HTML5.
+  </video>
+
+  <script>
+    const video = document.getElementById("miVideo");
+
+    video.addEventListener("mouseenter", () => {
+      video.play();
+    });
+
+    video.addEventListener("mouseleave", () => {
+      video.pause();
+      video.currentTime = 0;
+    });
+  </script>
+</body>
+</html>
